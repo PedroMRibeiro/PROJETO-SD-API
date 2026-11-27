@@ -11,7 +11,9 @@ app.get('/health', (req, res) => {
 app.get('/info', (req, res) => { 
   res.json({ 
     uc: 'Sistemas Distribuídos', 
-    curso: 'TPSI' 
+    curso: 'TPSI',
+    anoLetivo: '2026/2027', 
+    estudante:  36337
   }); 
 }); 
  
